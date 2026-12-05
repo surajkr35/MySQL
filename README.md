@@ -4,5 +4,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0175-combine-two-tables](https://github.com/surajkr35/MySQL/tree/main/LeetCode/Easy/0175-combine-two-tables/) | Easy |
 | [0196-delete-duplicate-emails](https://github.com/surajkr35/MySQL/tree/main/LeetCode/Easy/0196-delete-duplicate-emails/) | Easy |
 <!---LeetCode Topics End-->
