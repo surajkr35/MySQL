@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0175-combine-two-tables](https://github.com/surajkr35/MySQL/tree/main/LeetCode/Easy/0175-combine-two-tables/) | Easy |
+| [0178-rank-scores](https://github.com/surajkr35/MySQL/tree/main/LeetCode/Medium/0178-rank-scores/) | Medium |
 | [0181-employees-earning-more-than-their-managers](https://github.com/surajkr35/MySQL/tree/main/LeetCode/Easy/0181-employees-earning-more-than-their-managers/) | Easy |
 | [0182-duplicate-emails](https://github.com/surajkr35/MySQL/tree/main/LeetCode/Easy/0182-duplicate-emails/) | Easy |
 | [0183-customers-who-never-order](https://github.com/surajkr35/MySQL/tree/main/LeetCode/Easy/0183-customers-who-never-order/) | Easy |
